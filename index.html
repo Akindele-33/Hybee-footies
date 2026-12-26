@@ -1,0 +1,876 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Discover stylish unisex sandals, slippers, shoes, half-shoes and belts at Hybee Footies.">
+
+    <title>Hybee Footies | Step Into Your Style</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Montserrat:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+
+<body>
+
+<!-- ANNOUNCEMENT BAR -->
+<div class="announcement-bar">
+    <p>
+        <i class="fa-solid fa-truck-fast"></i>
+        Quality footwear. Everyday confidence. Nationwide delivery.
+    </p>
+</div>
+
+<!-- HEADER -->
+<header class="header" id="header">
+    <div class="container nav-container">
+
+        <a href="#home" class="brand-logo">
+            <img src="img/logo for hybee.png" alt="Hybee Footies Logo">
+        </a>
+
+        <nav class="desktop-nav">
+            <a href="#home" class="nav-link active">Home</a>
+            <a href="#about" class="nav-link">Our Story</a>
+            <a href="#featured" class="nav-link">Collections</a>
+            <a href="#all-products" class="nav-link">Shop</a>
+            <a href="#contact" class="nav-link">Contact</a>
+        </nav>
+
+        <div class="nav-actions">
+            <button class="icon-button search-toggle" aria-label="Search">
+                <i class="fa-solid fa-magnifying-glass"></i>
+            </button>
+
+            <button class="icon-button wishlist-toggle" aria-label="Wishlist">
+                <i class="fa-regular fa-heart"></i>
+                <span class="count-badge" id="wishlistCount">0</span>
+            </button>
+
+            <button class="icon-button cart-toggle" aria-label="Shopping bag">
+                <i class="fa-solid fa-bag-shopping"></i>
+                <span class="count-badge" id="cartCount">0</span>
+            </button>
+        </div>
+
+        <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Open menu">
+            <i class="fa-solid fa-bars"></i>
+        </button>
+    </div>
+
+    <!-- MOBILE NAVIGATION -->
+    <div class="mobile-nav" id="mobileNav">
+        <a href="#home">Home</a>
+        <a href="#about">Our Story</a>
+        <a href="#featured">Collections</a>
+        <a href="#all-products">Shop</a>
+        <a href="#contact">Contact</a>
+    </div>
+
+    <!-- SEARCH PANEL -->
+    <div class="search-panel" id="searchPanel">
+        <div class="search-box">
+            <input
+                type="text"
+                id="searchInput"
+                placeholder="Search shoes, sandals, slippers..."
+            >
+            <button id="searchButton" aria-label="Search products">
+                <i class="fa-solid fa-magnifying-glass"></i>
+            </button>
+        </div>
+    </div>
+</header>
+
+<!-- HERO SECTION -->
+<section class="hero" id="home">
+    <div class="hero-background-shape"></div>
+
+    <div class="container hero-container">
+        <div class="hero-content" data-reveal="left">
+            <div class="hero-tag">
+                <span></span>
+                YOUR NEXT FAVOURITE PAIR STARTS HERE
+            </div>
+
+            <h1>
+                Good shoes.
+                <span>Better moves.</span>
+            </h1>
+
+            <p>
+                From everyday comfort to standout styles,
+                discover footwear that makes every step count.
+            </p>
+
+            <div class="hero-buttons">
+                <a href="#all-products" class="primary-button">
+                    Explore Collection
+                    <i class="fa-solid fa-arrow-right"></i>
+                </a>
+
+                <a href="#about" class="secondary-button">
+                    Discover Us
+                </a>
+            </div>
+
+            <div class="hero-bottom-info">
+                <div class="hero-mini-avatars">
+                    <span><i class="fa-solid fa-user"></i></span>
+                    <span><i class="fa-solid fa-user"></i></span>
+                    <span><i class="fa-solid fa-user"></i></span>
+                </div>
+
+                <div>
+                    <strong>100+ happy customers</strong>
+                    <small>And counting...</small>
+                </div>
+            </div>
+        </div>
+
+        <!-- HERO IMAGE: ADD YOUR OWN FOOTWEAR IMAGE -->
+        <div class="hero-visual" data-reveal="right">
+            <div class="hero-image-frame">
+                <img
+                    src="img/hero.jpeg"
+                    alt="Hybee Footies featured footwear"
+                    class="slot-image hero-slot-image"
+                    onerror="this.hidden = true"
+                >
+                <div class="hero-image-decoration"></div>
+            </div>
+
+            <div class="floating-label floating-label-one">
+                <i class="fa-solid fa-star"></i>
+                <div>
+                    <strong>Quality First</strong>
+                    <small>Made for your lifestyle</small>
+                </div>
+            </div>
+
+            <div class="floating-label floating-label-two">
+                <strong>HYBEE</strong>
+                <span>STEP WITH CONFIDENCE</span>
+            </div>
+        </div>
+    </div>
+
+    <div class="hero-bottom-line">
+        <span>STYLE</span>
+        <span class="hero-line"></span>
+        <span>COMFORT</span>
+        <span class="hero-line"></span>
+        <span>CONFIDENCE</span>
+    </div>
+</section>
+
+<!-- BRAND INTRO STRIP -->
+<section class="brand-strip">
+    <div class="container brand-strip-content">
+        <div>
+            <i class="fa-solid fa-shoe-prints"></i>
+            <span>Everyday Style</span>
+        </div>
+
+        <div>
+            <i class="fa-solid fa-heart"></i>
+            <span>Comfort You Deserve</span>
+        </div>
+
+        <div>
+            <i class="fa-solid fa-gem"></i>
+            <span>Quality Selection</span>
+        </div>
+
+        <div>
+            <i class="fa-solid fa-truck-fast"></i>
+            <span>Delivery Available</span>
+        </div>
+    </div>
+</section>
+
+<!-- FEATURED COLLECTION -->
+<section class="featured-section section-padding" id="featured">
+    <div class="container">
+        <div class="section-heading" data-reveal="up">
+            <div>
+                <span class="section-eyebrow">THE HYBEE EDIT</span>
+                <h2>Find your <span>pair.</span></h2>
+                <p>
+                    A little something for every step,
+                    every mood and every occasion.
+                </p>
+            </div>
+
+            <a href="#all-products" class="text-link">
+                Check more
+                <i class="fa-solid fa-arrow-right"></i>
+            </a>
+        </div>
+
+        <div class="carousel-controls">
+            <span>OUR FAVOURITES</span>
+
+            <div class="carousel-arrows">
+                <button id="previousProducts" aria-label="Previous products">
+                    <i class="fa-solid fa-arrow-left"></i>
+                </button>
+
+                <button id="nextProducts" aria-label="Next products">
+                    <i class="fa-solid fa-arrow-right"></i>
+                </button>
+            </div>
+        </div>
+
+        <div class="featured-products" id="featuredProducts">
+            <!-- JavaScript inserts three products at a time -->
+        </div>
+
+        <div class="carousel-progress-track">
+            <div class="carousel-progress" id="carouselProgress"></div>
+        </div>
+
+        <p class="carousel-note">
+            <i class="fa-solid fa-circle-info"></i>
+            Discover more of our favourites as the collection moves.
+        </p>
+    </div>
+</section>
+
+<!-- ABOUT SECTION -->
+<section class="about-section section-padding" id="about">
+    <div class="container about-container">
+        <div class="about-visual" data-reveal="left">
+            <div class="about-image-main">
+                <img
+                    src="img/about pic.jpeg"
+                    alt="Hybee Footies brand photograph"
+                    class="slot-image about-slot-image"
+                    onerror="this.hidden = true"
+                >
+            </div>
+
+            <div class="about-small-card">
+                <i class="fa-solid fa-award"></i>
+                <div>
+                    <strong>10 Years</strong>
+                    <span>Of experience</span>
+                </div>
+            </div>
+
+            <div class="about-orange-shape"></div>
+        </div>
+
+        <div class="about-content" data-reveal="right">
+            <span class="section-eyebrow">A LITTLE ABOUT US</span>
+
+            <h2>
+                More than footwear.
+                <span>It's how you show up.</span>
+            </h2>
+
+            <p>
+                At Hybee Footies, we believe that the right footwear
+                does more than complete an outfit. It adds confidence
+                to every step you take.
+            </p>
+
+            <p>
+                With 10 years of experience in the footwear business,
+                we've built our name around quality selections,
+                dependable service and styles that suit different
+                personalities and lifestyles.
+            </p>
+
+            <p>
+                From unisex sandals and slippers to shoes,
+                half-shoes and belts, we're here to help you
+                find something you'll love wearing.
+            </p>
+
+            <a href="#all-products" class="primary-button">
+                Explore Our Products
+                <i class="fa-solid fa-arrow-right"></i>
+            </a>
+        </div>
+    </div>
+</section>
+
+<!-- STATISTICS -->
+<section class="stats-section">
+    <div class="container stats-container">
+        <div class="stat-item" data-reveal="up">
+            <strong>10+</strong>
+            <span>Years of Experience</span>
+        </div>
+
+        <div class="stat-item" data-reveal="up">
+            <strong>100+</strong>
+            <span>Trusted Customers</span>
+        </div>
+
+        <div class="stat-item" data-reveal="up">
+            <strong>100%</strong>
+            <span>Commitment to Quality</span>
+        </div>
+
+        <div class="stat-item" data-reveal="up">
+            <strong>UNISEX</strong>
+            <span>Footwear for Everyone</span>
+        </div>
+    </div>
+</section>
+
+<!-- PRODUCT CATEGORIES -->
+<section class="categories-section section-padding">
+    <div class="container">
+        <div class="section-heading centered-heading" data-reveal="up">
+            <span class="section-eyebrow">EXPLORE YOUR STYLE</span>
+
+            <h2>
+                Made for <span>every occasion.</span>
+            </h2>
+
+            <p>
+                Whatever your style, there's a Hybee pair waiting for you.
+            </p>
+        </div>
+
+        <div class="category-grid">
+            <a href="#all-products" class="category-card" data-category-link="Sandals" data-reveal="up">
+                <div class="category-placeholder">
+                    <img src="img/sandals 1.jpg" alt="Hybee sandals" class="slot-image" onerror="this.hidden = true">
+                </div>
+                <div class="category-card-content">
+                    <span>01 / THE EVERYDAY EDIT</span>
+                    <h3>Sandals</h3>
+                    <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                </div>
+            </a>
+
+            <a href="#all-products" class="category-card" data-category-link="Shoes" data-reveal="up">
+                <div class="category-placeholder">
+                    <img src="img/classic shoes.jpg" alt="Hybee shoes" class="slot-image" onerror="this.hidden = true">
+                </div>
+                <div class="category-card-content">
+                    <span>02 / THE CLASSICS</span>
+                    <h3>Shoes</h3>
+                    <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                </div>
+            </a>
+
+            <a href="#all-products" class="category-card" data-category-link="Half-Shoes" data-reveal="up">
+                <div class="category-placeholder">
+                    <img src="img/half shoes .jpeg" alt="Hybee half-shoes" class="slot-image" onerror="this.hidden = true">
+                </div>
+                <div class="category-card-content">
+                    <span>03 / THE SMART EDIT</span>
+                    <h3>Half-Shoes</h3>
+                    <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                </div>
+            </a>
+
+            <a href="#all-products" class="category-card" data-category-link="Belts" data-reveal="up">
+                <div class="category-placeholder">
+                    <img src="img/belt.jpg" alt="Hybee belts" class="slot-image" onerror="this.hidden = true">
+                </div>
+                <div class="category-card-content">
+                    <span>04 / THE FINISHING TOUCH</span>
+                    <h3>Belts</h3>
+                    <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                </div>
+            </a>
+        </div>
+    </div>
+</section>
+
+<!-- ALL PRODUCTS -->
+<section class="all-products-section section-padding" id="all-products">
+    <div class="container">
+        <div class="section-heading" data-reveal="up">
+            <div>
+                <span class="section-eyebrow">THE FULL COLLECTION</span>
+                <h2>Shop the <span>collection.</span></h2>
+                <p>
+                    Take your time. Your next favourite pair might be here.
+                </p>
+            </div>
+        </div>
+
+        <div class="product-filter" data-reveal="up">
+            <button class="category-tab active" data-category="All">All Products</button>
+            <button class="category-tab" data-category="Sandals">Sandals</button>
+            <button class="category-tab" data-category="Shoes">Shoes</button>
+            <button class="category-tab" data-category="Half-Shoes">Half-Shoes</button>
+            <button class="category-tab" data-category="Belts">Belts</button>
+        </div>
+
+        <div class="all-products-grid" id="allProductsGrid">
+            <!-- JavaScript inserts products here -->
+        </div>
+
+        <div class="empty-products" id="emptyProducts" hidden>
+            <i class="fa-solid fa-box-open"></i>
+            <h3>No products found</h3>
+            <p>Try another category or search term.</p>
+        </div>
+    </div>
+</section>
+
+<!-- WHY CHOOSE HYBEE -->
+<section class="why-section section-padding">
+    <div class="container why-container">
+        <div class="why-heading" data-reveal="left">
+            <span class="section-eyebrow">THE HYBEE DIFFERENCE</span>
+
+            <h2>
+                Why make us
+                <span>your choice?</span>
+            </h2>
+
+            <p>
+                We want every customer to leave with more than
+                just a purchase. We want you to enjoy the experience.
+            </p>
+
+            <a href="#all-products" class="primary-button">
+                Find Your Pair
+                <i class="fa-solid fa-arrow-right"></i>
+            </a>
+        </div>
+
+        <div class="why-list">
+            <div class="why-item" data-reveal="right">
+                <div class="why-icon">
+                    <i class="fa-solid fa-medal"></i>
+                </div>
+                <div>
+                    <h3>Experience You Can Trust</h3>
+                    <p>
+                        A decade of experience helping customers
+                        find footwear they love.
+                    </p>
+                </div>
+                <span>01</span>
+            </div>
+
+            <div class="why-item" data-reveal="right">
+                <div class="why-icon">
+                    <i class="fa-solid fa-star"></i>
+                </div>
+                <div>
+                    <h3>Quality Selection</h3>
+                    <p>
+                        Carefully selected footwear and accessories
+                        for different tastes and occasions.
+                    </p>
+                </div>
+                <span>02</span>
+            </div>
+
+            <div class="why-item" data-reveal="right">
+                <div class="why-icon">
+                    <i class="fa-solid fa-people-group"></i>
+                </div>
+                <div>
+                    <h3>Customer First</h3>
+                    <p>
+                        We value every customer and aim to make
+                        shopping simple and enjoyable.
+                    </p>
+                </div>
+                <span>03</span>
+            </div>
+
+            <div class="why-item" data-reveal="right">
+                <div class="why-icon">
+                    <i class="fa-solid fa-truck-fast"></i>
+                </div>
+                <div>
+                    <h3>Convenient Ordering</h3>
+                    <p>
+                        Choose your preferred pair and send your
+                        order directly through WhatsApp.
+                    </p>
+                </div>
+                <span>04</span>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- CALL TO ACTION -->
+<section class="cta-section">
+    <div class="cta-decoration cta-decoration-one"></div>
+    <div class="cta-decoration cta-decoration-two"></div>
+
+    <div class="container cta-content" data-reveal="up">
+        <span>YOUR STYLE DESERVES BETTER</span>
+
+        <h2>
+            Ready to find
+            your next pair?
+        </h2>
+
+        <p>
+            Explore our collection and make every step count.
+        </p>
+
+        <a href="#all-products" class="cta-button">
+            Shop Hybee Footies
+            <i class="fa-solid fa-arrow-right"></i>
+        </a>
+    </div>
+</section>
+
+<!-- CONTACT -->
+<section class="contact-section section-padding" id="contact">
+    <div class="container contact-container">
+        <div class="contact-content" data-reveal="left">
+            <span class="section-eyebrow">LET'S CONNECT</span>
+
+            <h2>
+                Have a question?
+                <span>We're here.</span>
+            </h2>
+
+            <p>
+                Need help choosing a size, checking availability
+                or placing an order? Reach out to us.
+            </p>
+
+            <div class="contact-detail">
+                <i class="fa-brands fa-whatsapp"></i>
+                <div>
+                    <span>WhatsApp / Phone</span>
+                    <strong>08123198846</strong>
+                </div>
+            </div>
+
+            <div class="contact-detail">
+                <i class="fa-solid fa-clock"></i>
+                <div>
+                    <span>Shopping enquiries</span>
+                    <strong>We're happy to assist.</strong>
+                </div>
+            </div>
+
+            <a href="https://wa.me/2348123198846"
+               target="_blank"
+               rel="noopener noreferrer"
+               class="primary-button">
+                Chat With Us
+                <i class="fa-brands fa-whatsapp"></i>
+            </a>
+        </div>
+
+        <div class="contact-visual" data-reveal="right">
+            <div class="contact-logo-wrap">
+                <img src="img/logo for hybee.png" alt="Hybee Footies">
+            </div>
+            <span>STEP WITH CONFIDENCE.</span>
+        </div>
+    </div>
+</section>
+
+<!-- NEWSLETTER -->
+<section class="newsletter-section">
+    <div class="container newsletter-container">
+        <div>
+            <span class="section-eyebrow">STAY IN THE LOOP</span>
+            <h2>Good things are worth keeping up with.</h2>
+            <p>Be the first to hear about new arrivals and collections.</p>
+        </div>
+
+        <form id="newsletterForm" class="newsletter-form">
+            <input
+                type="email"
+                placeholder="Enter your email address"
+                required
+            >
+
+            <button type="submit">
+                Subscribe
+                <i class="fa-solid fa-arrow-right"></i>
+            </button>
+        </form>
+    </div>
+</section>
+
+<!-- FOOTER: NO NAVIGATION LINKS -->
+<footer class="footer">
+    <div class="container footer-container">
+        <div class="footer-brand">
+            <img src="img/logo for hybee.png" alt="Hybee Footies">
+
+            <p>
+                DEALING IN ALL KINDS OF UNISEX SLIPPERS,
+                SANDALS, SHOES, HALF-SHOES AND BELTS.
+            </p>
+
+            <div class="social-links">
+                <!-- Replace # with the actual social media URLs -->
+                <a href="#" aria-label="Instagram">
+                    <i class="fa-brands fa-instagram"></i>
+                </a>
+
+                <a href="#" aria-label="Facebook">
+                    <i class="fa-brands fa-facebook-f"></i>
+                </a>
+
+                <a href="#" aria-label="X">
+                    <i class="fa-brands fa-x-twitter"></i>
+                </a>
+
+                <a href="https://wa.me/2348123198846"
+                   target="_blank"
+                   rel="noopener noreferrer"
+                   aria-label="WhatsApp">
+                    <i class="fa-brands fa-whatsapp"></i>
+                </a>
+            </div>
+        </div>
+
+        <div class="footer-contact">
+            <h3>GET IN TOUCH</h3>
+
+            <p>
+                <i class="fa-brands fa-whatsapp"></i>
+                08123198846
+            </p>
+
+            <p>
+                <i class="fa-solid fa-shoe-prints"></i>
+                Footwear for everyone.
+            </p>
+        </div>
+    </div>
+
+    <div class="footer-bottom">
+        <p>
+            &copy; <span id="currentYear"></span> Hybee Footies.
+            All rights reserved.
+        </p>
+        <span>Designed with care.</span>
+    </div>
+</footer>
+
+<!-- PRODUCT MODAL -->
+<div class="modal-overlay" id="productModal">
+    <div class="product-modal">
+        <button class="modal-close" id="closeProductModal" aria-label="Close">
+            <i class="fa-solid fa-xmark"></i>
+        </button>
+
+        <div class="modal-product-visual">
+            <img id="modalProductImage" src="" alt="">
+        </div>
+
+        <div class="modal-product-content">
+            <span class="section-eyebrow">HYBEE COLLECTION</span>
+
+            <h2 id="modalProductName"></h2>
+
+            <strong class="modal-price" id="modalProductPrice"></strong>
+
+            <p id="modalProductDescription"></p>
+
+            <div class="product-option">
+                <label for="productSize">Select your size</label>
+
+                <select id="productSize" required>
+                    <option value="">Choose size</option>
+                    <option value="EU 36">EU 36</option>
+                    <option value="EU 37">EU 37</option>
+                    <option value="EU 38">EU 38</option>
+                    <option value="EU 39">EU 39</option>
+                    <option value="EU 40">EU 40</option>
+                    <option value="EU 41">EU 41</option>
+                    <option value="EU 42">EU 42</option>
+                    <option value="EU 43">EU 43</option>
+                    <option value="EU 44">EU 44</option>
+                    <option value="EU 45">EU 45</option>
+                    <option value="EU 46">EU 46</option>
+                </select>
+            </div>
+
+            <div class="product-option">
+                <label for="productColour">Preferred colour</label>
+
+                <select id="productColour" required>
+                    <option value="">Choose colour</option>
+                    <option value="Black">Black</option>
+                    <option value="Brown">Brown</option>
+                    <option value="White">White</option>
+                    <option value="Cream">Cream</option>
+                    <option value="Blue">Blue</option>
+                    <option value="Grey">Grey</option>
+                    <option value="Other / Confirm with seller">Other / Confirm with seller</option>
+                </select>
+            </div>
+
+            <div class="product-option">
+                <label>Quantity</label>
+
+                <div class="quantity-control">
+                    <button id="quantityMinus" type="button">−</button>
+                    <input type="number" id="productQuantity" value="1" min="1" max="50">
+                    <button id="quantityPlus" type="button">+</button>
+                </div>
+            </div>
+
+            <div class="product-option">
+                <label for="deliveryLocation">Delivery location</label>
+
+                <input
+                    type="text"
+                    id="deliveryLocation"
+                    placeholder="Enter your town or delivery address"
+                    required
+                >
+            </div>
+
+            <div class="modal-actions">
+                <button class="primary-button" id="modalAddToCart">
+                    <i class="fa-solid fa-bag-shopping"></i>
+                    Add To Cart
+                </button>
+
+                <button class="modal-buy-button" id="modalBuyNow">
+                    Order Now
+                </button>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- CART DRAWER -->
+<div class="drawer-overlay" id="drawerOverlay"></div>
+
+<aside class="side-drawer" id="cartDrawer">
+    <div class="drawer-header">
+        <div>
+            <span class="section-eyebrow">YOUR SELECTION</span>
+            <h2>Shopping Bag</h2>
+        </div>
+
+        <button id="closeCart" aria-label="Close cart">
+            <i class="fa-solid fa-xmark"></i>
+        </button>
+    </div>
+
+    <div class="drawer-items" id="cartItems"></div>
+
+    <div class="drawer-footer">
+        <div class="subtotal-row">
+            <span>Subtotal</span>
+            <strong id="cartSubtotal">₦0</strong>
+        </div>
+
+        <p>Delivery charges will be confirmed with the seller.</p>
+
+        <button class="primary-button checkout-button" id="checkoutButton">
+            Proceed To Checkout
+            <i class="fa-solid fa-arrow-right"></i>
+        </button>
+    </div>
+</aside>
+
+<!-- WISHLIST DRAWER -->
+<aside class="side-drawer wishlist-drawer" id="wishlistDrawer">
+    <div class="drawer-header">
+        <div>
+            <span class="section-eyebrow">SAVED FOR LATER</span>
+            <h2>Your Wishlist</h2>
+        </div>
+
+        <button id="closeWishlist" aria-label="Close wishlist">
+            <i class="fa-solid fa-xmark"></i>
+        </button>
+    </div>
+
+    <div class="drawer-items" id="wishlistItems"></div>
+</aside>
+
+<!-- CHECKOUT MODAL -->
+<div class="modal-overlay" id="checkoutModal">
+    <div class="checkout-modal">
+        <button class="modal-close" id="closeCheckout" aria-label="Close">
+            <i class="fa-solid fa-xmark"></i>
+        </button>
+
+        <span class="section-eyebrow">ALMOST THERE</span>
+
+        <h2>Complete your order.</h2>
+
+        <p>
+            Fill in your details and we'll prepare your order
+            through WhatsApp.
+        </p>
+
+        <form id="checkoutForm">
+            <div class="checkout-field">
+                <label for="customerName">Full name</label>
+                <input
+                    type="text"
+                    id="customerName"
+                    placeholder="Your full name"
+                    required
+                >
+            </div>
+
+            <div class="checkout-field">
+                <label for="customerPhone">Phone number</label>
+                <input
+                    type="tel"
+                    id="customerPhone"
+                    placeholder="Your phone number"
+                    required
+                >
+            </div>
+
+            <div class="checkout-field">
+                <label for="customerAddress">Delivery address</label>
+                <textarea
+                    id="customerAddress"
+                    placeholder="Enter your complete delivery address"
+                    required
+                ></textarea>
+            </div>
+
+            <div class="checkout-field">
+                <label for="customerNote">Additional instructions (optional)</label>
+                <textarea
+                    id="customerNote"
+                    placeholder="Any additional information?"
+                ></textarea>
+            </div>
+
+            <div class="checkout-total">
+                <span>Order subtotal</span>
+                <strong id="checkoutTotal">₦0</strong>
+            </div>
+
+            <button type="submit" class="primary-button checkout-submit">
+                Send Order Via WhatsApp
+                <i class="fa-brands fa-whatsapp"></i>
+            </button>
+        </form>
+    </div>
+</div>
+
+<!-- TOAST -->
+<div class="toast" id="toast">
+    <i class="fa-solid fa-circle-check"></i>
+    <span id="toastMessage">Success</span>
+</div>
+
+<!-- JAVASCRIPT -->
+<script src="script.js" defer></script>
+
+</body>
+</html>
